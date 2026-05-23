@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>EventSphere</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>EventSphere</h1>
+
+    <h2>Total Registrations:
+      <span id="count">0</span>
+    </h2>
+
+    <div class="card">
+
+      <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30"
+        alt="Event Image">
+
+      <h2>College Fest 2026</h2>
+
+      <p><b>Agenda Day:</b> 15 June 2026</p>
+
+      <p><b>Venue:</b> Andhra University Ground</p>
+
+      <p><b>Category:</b> Music & Dance</p>
+
+      <button onclick="showForm()">
+        Register Now
+      </button>
+
+      <div id="formBox" style="display:none;">
+
+        <input type="text"
+          id="studentName"
+          placeholder="Enter Your Name">
+
+        <input type="text"
+          id="year"
+          placeholder="Studying Year">
+
+        <input type="text"
+          id="branch"
+          placeholder="Branch">
+
+        <input type="text"
+          id="regNumber"
+          placeholder="Registration Number">
+
+        <select id="ticketType"
+          onchange="showPaymentOptions()">
+
+          <option value="">Select Ticket Type</option>
+
+          <option value="Free">Free Ticket</option>
+
+          <option value="Paid">Paid Ticket - ₹299</option>
+
+        </select>
+
+        <div id="paymentBox" style="display:none;">
+
+          <select id="paymentMethod">
+
+            <option>PhonePe</option>
+
+            <option>Google Pay</option>
+
+            <option>UPI</option>
+
+          </select>
+
+        </div>
+
+        <button onclick="registerEvent()">
+          Confirm Registration
+        </button>
+
+      </div>
+
+      <h3 id="message"></h3>
+
+      <h3 id="ticket"></h3>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

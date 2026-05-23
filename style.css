@@ -1,0 +1,50 @@
+body {
+  background-color: #dbefff;
+  font-family: Arial;
+}
+
+.container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: white;
+  width: 380px;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px gray;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+button {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input,
+select {
+  width: 90%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+#message {
+  color: green;
+  margin-top: 15px;
+}
+
+#ticket {
+  color: blue;
+  margin-top: 10px;
+}
